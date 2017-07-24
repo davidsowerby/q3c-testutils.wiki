@@ -2,6 +2,174 @@
 # Change Log for q3c-testUtil
 
 
+# [0.5.1.3.25b4a86](https://github.com/davidsowerby/q3c-testUtil/tree/0.5.1.3.25b4a86) (2017-07-24)
+
+## Summary
+
+- Fix [38](https://github.com/davidsowerby/q3c-testUtil/issues/38) kaytee-plugin to 0.15.3.0
+- kaytee-plugin to 0.15.2.0
+- kaytee-plugin to 0.15.0.0
+- Fix [37](https://github.com/davidsowerby/q3c-testUtil/issues/37) Applied KayTee plugin, removed resulting redundant build steps
+- Corrected gitignore
+- Corrected gitignore
+- Fix [34](https://github.com/davidsowerby/q3c-testUtil/issues/34) Compare with blank lines removed
+- Fix [31](https://github.com/davidsowerby/q3c-testUtil/issues/31) create build info file
+- Fix [30](https://github.com/davidsowerby/q3c-testUtil/issues/30) Jacoco quality gate
+- Fix [29](https://github.com/davidsowerby/q3c-testUtil/issues/29) Quality improvements
+- Fix [28](https://github.com/davidsowerby/q3c-testUtil/issues/28) sonar added to build
+- Fix [24](https://github.com/davidsowerby/q3c-testUtil/issues/24) Extract integration test
+- Fix [25](https://github.com/davidsowerby/q3c-testUtil/issues/25) check dependsOn integrationTest
+- Fix [23](https://github.com/davidsowerby/q3c-testUtil/issues/23) Integration tests added
+- Fix [22](https://github.com/davidsowerby/q3c-testUtil/issues/22) Versioning plugin
+- Merge remote-tracking branch 'origin/develop' into develop
+- Fix [20](https://github.com/davidsowerby/q3c-testUtil/issues/20) TestResource corrected
+- gradle wrapper was being git ignored
+- Added to test build trigger for CI
+
+
+## Issues closed
+
+### Fixes
+- [20](https://github.com/davidsowerby/q3c-testUtil/issues/20) TestResourceTest failures on Jenkins
+- [38](https://github.com/davidsowerby/q3c-testUtil/issues/38) KayTee build: Generate Change Log failed
+ 
+
+### Quality
+- [29](https://github.com/davidsowerby/q3c-testUtil/issues/29) Tech debt - first sonar build
+ 
+
+### Enhancements
+- [34](https://github.com/davidsowerby/q3c-testUtil/issues/34) File compare ignoring blank lines
+ 
+
+### Tasks
+- [22](https://github.com/davidsowerby/q3c-testUtil/issues/22) Build to use Jenkins build number
+- [23](https://github.com/davidsowerby/q3c-testUtil/issues/23) Add integration tests to build
+- [24](https://github.com/davidsowerby/q3c-testUtil/issues/24) Extract integration test set up to separate script
+- [25](https://github.com/davidsowerby/q3c-testUtil/issues/25) gradle check should depend on IntegrationTest
+- [28](https://github.com/davidsowerby/q3c-testUtil/issues/28) Add sonar into build
+- [30](https://github.com/davidsowerby/q3c-testUtil/issues/30) Fail on jacoco thresholds
+- [31](https://github.com/davidsowerby/q3c-testUtil/issues/31) Add step to create build info file 
+- [37](https://github.com/davidsowerby/q3c-testUtil/issues/37) Clean up build and apply KayTee
+ 
+
+
+## Detail
+
+Fix [38](https://github.com/davidsowerby/q3c-testUtil/issues/38) kaytee-plugin to 0.15.3.0
+
+
+---
+
+kaytee-plugin to 0.15.2.0
+
+
+---
+
+kaytee-plugin to 0.15.0.0
+
+removed redundantly tracked files (classes folder)
+
+
+---
+
+Fix [37](https://github.com/davidsowerby/q3c-testUtil/issues/37) Applied KayTee plugin, removed resulting redundant build steps
+
+
+---
+
+Corrected gitignore
+
+
+---
+
+Corrected gitignore
+
+
+---
+
+Fix [34](https://github.com/davidsowerby/q3c-testUtil/issues/34) Compare with blank lines removed
+
+Added FileTestUtil.compareIgnoreBlankLines
+
+
+---
+
+Fix [31](https://github.com/davidsowerby/q3c-testUtil/issues/31) create build info file
+
+
+---
+
+Fix [30](https://github.com/davidsowerby/q3c-testUtil/issues/30) Jacoco quality gate
+
+breaks build when thresholds not met.  Currently just outputs failures to shell
+
+
+---
+
+Fix [29](https://github.com/davidsowerby/q3c-testUtil/issues/29) Quality improvements
+
+
+---
+
+Fix [28](https://github.com/davidsowerby/q3c-testUtil/issues/28) sonar added to build
+
+
+---
+
+Fix [24](https://github.com/davidsowerby/q3c-testUtil/issues/24) Extract integration test
+
+Replaced home grown with 3rd party plugin.
+ Still some common config, required, but that should be covered by [26](https://github.com/davidsowerby/q3c-testUtil/issues/26)
+
+
+---
+
+Fix [25](https://github.com/davidsowerby/q3c-testUtil/issues/25) check dependsOn integrationTest
+
+
+---
+
+Fix [23](https://github.com/davidsowerby/q3c-testUtil/issues/23) Integration tests added
+
+Build file modified and dummy tests included
+
+
+---
+
+Fix [22](https://github.com/davidsowerby/q3c-testUtil/issues/22) Versioning plugin
+
+Script plugin for versioning strategy of major.minor,<jenkins build number>
+Requires setting of ext.majorMinorVersion in build.gradle
+
+
+---
+
+Merge remote-tracking branch 'origin/develop' into develop
+
+
+---
+
+Fix [20](https://github.com/davidsowerby/q3c-testUtil/issues/20) TestResource corrected
+
+Uses Class.getResource() correctly, all previous methods deprecated and will be removed by v0.9
+Tests and test resources refactored to mirror source correctly
+Gradle wrapper was being git ignored
+
+
+---
+
+gradle wrapper was being git ignored
+
+
+---
+
+Added to test build trigger for CI
+
+
+---
+---
+
 # [0.8.1](https://github.com/davidsowerby/q3c-testUtil/tree/0.8.1) (2016-02-13)
 
 ## Summary
