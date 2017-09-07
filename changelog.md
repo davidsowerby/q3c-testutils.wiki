@@ -1,28 +1,56 @@
 
-# Change Log for q3c-testUtil
+# Change Log for q3c-testutils
 
 
-# [0.5.1.3.25b4a86](https://github.com/davidsowerby/q3c-testUtil/tree/0.5.1.3.25b4a86) (2017-07-24)
+# [0.10.0.0.68d40b5](https://github.com/davidsowerby/q3c-testutils/tree/0.10.0.0.68d40b5) (2017-07-26)
 
 ## Summary
 
-- Fix [38](https://github.com/davidsowerby/q3c-testUtil/issues/38) kaytee-plugin to 0.15.3.0
+- Fix [41](https://github.com/davidsowerby/q3c-testutils/issues/41) Fix [43](https://github.com/davidsowerby/q3c-testutils/issues/43) version number re-aligned, group changed to uk.q3c.util
+
+
+## Issues closed
+
+### Quality
+- [43](https://github.com/davidsowerby/q3c-testutils/issues/43) Bring version number back in to line
+ 
+
+### Tasks
+- [41](https://github.com/davidsowerby/q3c-testutils/issues/41) Change group to 'uk.q3c.util'
+ 
+
+
+## Detail
+
+Fix [41](https://github.com/davidsowerby/q3c-testutils/issues/41) Fix [43](https://github.com/davidsowerby/q3c-testutils/issues/43) version number re-aligned, group changed to uk.q3c.util
+
+Previously deprecated TestResource methods removed. Various dependencies updated
+
+
+---
+---
+
+# [0.5.1.3.25b4a86](https://github.com/davidsowerby/q3c-testutils/tree/0.5.1.3.25b4a86) (2017-07-24)
+
+## Summary
+
+- Fix [38](https://github.com/davidsowerby/q3c-testutils/issues/38) kaytee-plugin to 0.15.3.0
 - kaytee-plugin to 0.15.2.0
 - kaytee-plugin to 0.15.0.0
-- Fix [37](https://github.com/davidsowerby/q3c-testUtil/issues/37) Applied KayTee plugin, removed resulting redundant build steps
+- Fix [37](https://github.com/davidsowerby/q3c-testutils/issues/37) Applied KayTee plugin, removed resulting redundant build steps
 - Corrected gitignore
 - Corrected gitignore
-- Fix [34](https://github.com/davidsowerby/q3c-testUtil/issues/34) Compare with blank lines removed
-- Fix [31](https://github.com/davidsowerby/q3c-testUtil/issues/31) create build info file
-- Fix [30](https://github.com/davidsowerby/q3c-testUtil/issues/30) Jacoco quality gate
-- Fix [29](https://github.com/davidsowerby/q3c-testUtil/issues/29) Quality improvements
-- Fix [28](https://github.com/davidsowerby/q3c-testUtil/issues/28) sonar added to build
-- Fix [24](https://github.com/davidsowerby/q3c-testUtil/issues/24) Extract integration test
-- Fix [25](https://github.com/davidsowerby/q3c-testUtil/issues/25) check dependsOn integrationTest
-- Fix [23](https://github.com/davidsowerby/q3c-testUtil/issues/23) Integration tests added
-- Fix [22](https://github.com/davidsowerby/q3c-testUtil/issues/22) Versioning plugin
+- Fix [34](https://github.com/davidsowerby/q3c-testutils/issues/34) Compare with blank lines removed
+- Fix [31](https://github.com/davidsowerby/q3c-testutils/issues/31) create build info file
+- Fix [30](https://github.com/davidsowerby/q3c-testutils/issues/30) Jacoco quality gate
+- Fix [29](https://github.com/davidsowerby/q3c-testutils/issues/29) Quality improvements
+- Fix [28](https://github.com/davidsowerby/q3c-testutils/issues/28) sonar added to build
+- Fix [24](https://github.com/davidsowerby/q3c-testutils/issues/24) Extract integration test
+- Fix [25](https://github.com/davidsowerby/q3c-testutils/issues/25) check dependsOn integrationTest
+- Fix [23](https://github.com/davidsowerby/q3c-testutils/issues/23) Integration tests added
+- Fix [22](https://github.com/davidsowerby/q3c-testutils/issues/22) Versioning plugin
 - Merge remote-tracking branch 'origin/develop' into develop
-- Fix [20](https://github.com/davidsowerby/q3c-testUtil/issues/20) TestResource corrected
+- Fix [20](https://github.com/davidsowerby/q3c-testutils/issues/20) TestResource corrected
 - gradle wrapper was being git ignored
 - Added to test build trigger for CI
 
@@ -30,33 +58,33 @@
 ## Issues closed
 
 ### Fixes
-- [20](https://github.com/davidsowerby/q3c-testUtil/issues/20) TestResourceTest failures on Jenkins
-- [38](https://github.com/davidsowerby/q3c-testUtil/issues/38) KayTee build: Generate Change Log failed
+- [20](https://github.com/davidsowerby/q3c-testutils/issues/20) TestResourceTest failures on Jenkins
+- [38](https://github.com/davidsowerby/q3c-testutils/issues/38) KayTee build: Generate Change Log failed
  
 
 ### Quality
-- [29](https://github.com/davidsowerby/q3c-testUtil/issues/29) Tech debt - first sonar build
+- [29](https://github.com/davidsowerby/q3c-testutils/issues/29) Tech debt - first sonar build
  
 
 ### Enhancements
-- [34](https://github.com/davidsowerby/q3c-testUtil/issues/34) File compare ignoring blank lines
+- [34](https://github.com/davidsowerby/q3c-testutils/issues/34) File compare ignoring blank lines
  
 
 ### Tasks
-- [22](https://github.com/davidsowerby/q3c-testUtil/issues/22) Build to use Jenkins build number
-- [23](https://github.com/davidsowerby/q3c-testUtil/issues/23) Add integration tests to build
-- [24](https://github.com/davidsowerby/q3c-testUtil/issues/24) Extract integration test set up to separate script
-- [25](https://github.com/davidsowerby/q3c-testUtil/issues/25) gradle check should depend on IntegrationTest
-- [28](https://github.com/davidsowerby/q3c-testUtil/issues/28) Add sonar into build
-- [30](https://github.com/davidsowerby/q3c-testUtil/issues/30) Fail on jacoco thresholds
-- [31](https://github.com/davidsowerby/q3c-testUtil/issues/31) Add step to create build info file 
-- [37](https://github.com/davidsowerby/q3c-testUtil/issues/37) Clean up build and apply KayTee
+- [22](https://github.com/davidsowerby/q3c-testutils/issues/22) Build to use Jenkins build number
+- [23](https://github.com/davidsowerby/q3c-testutils/issues/23) Add integration tests to build
+- [24](https://github.com/davidsowerby/q3c-testutils/issues/24) Extract integration test set up to separate script
+- [25](https://github.com/davidsowerby/q3c-testutils/issues/25) gradle check should depend on IntegrationTest
+- [28](https://github.com/davidsowerby/q3c-testutils/issues/28) Add sonar into build
+- [30](https://github.com/davidsowerby/q3c-testutils/issues/30) Fail on jacoco thresholds
+- [31](https://github.com/davidsowerby/q3c-testutils/issues/31) Add step to create build info file 
+- [37](https://github.com/davidsowerby/q3c-testutils/issues/37) Clean up build and apply KayTee
  
 
 
 ## Detail
 
-Fix [38](https://github.com/davidsowerby/q3c-testUtil/issues/38) kaytee-plugin to 0.15.3.0
+Fix [38](https://github.com/davidsowerby/q3c-testutils/issues/38) kaytee-plugin to 0.15.3.0
 
 
 ---
@@ -73,7 +101,7 @@ removed redundantly tracked files (classes folder)
 
 ---
 
-Fix [37](https://github.com/davidsowerby/q3c-testUtil/issues/37) Applied KayTee plugin, removed resulting redundant build steps
+Fix [37](https://github.com/davidsowerby/q3c-testutils/issues/37) Applied KayTee plugin, removed resulting redundant build steps
 
 
 ---
@@ -88,56 +116,56 @@ Corrected gitignore
 
 ---
 
-Fix [34](https://github.com/davidsowerby/q3c-testUtil/issues/34) Compare with blank lines removed
+Fix [34](https://github.com/davidsowerby/q3c-testutils/issues/34) Compare with blank lines removed
 
 Added FileTestUtil.compareIgnoreBlankLines
 
 
 ---
 
-Fix [31](https://github.com/davidsowerby/q3c-testUtil/issues/31) create build info file
+Fix [31](https://github.com/davidsowerby/q3c-testutils/issues/31) create build info file
 
 
 ---
 
-Fix [30](https://github.com/davidsowerby/q3c-testUtil/issues/30) Jacoco quality gate
+Fix [30](https://github.com/davidsowerby/q3c-testutils/issues/30) Jacoco quality gate
 
 breaks build when thresholds not met.  Currently just outputs failures to shell
 
 
 ---
 
-Fix [29](https://github.com/davidsowerby/q3c-testUtil/issues/29) Quality improvements
+Fix [29](https://github.com/davidsowerby/q3c-testutils/issues/29) Quality improvements
 
 
 ---
 
-Fix [28](https://github.com/davidsowerby/q3c-testUtil/issues/28) sonar added to build
+Fix [28](https://github.com/davidsowerby/q3c-testutils/issues/28) sonar added to build
 
 
 ---
 
-Fix [24](https://github.com/davidsowerby/q3c-testUtil/issues/24) Extract integration test
+Fix [24](https://github.com/davidsowerby/q3c-testutils/issues/24) Extract integration test
 
 Replaced home grown with 3rd party plugin.
- Still some common config, required, but that should be covered by [26](https://github.com/davidsowerby/q3c-testUtil/issues/26)
+ Still some common config, required, but that should be covered by [26](https://github.com/davidsowerby/q3c-testutils/issues/26)
 
 
 ---
 
-Fix [25](https://github.com/davidsowerby/q3c-testUtil/issues/25) check dependsOn integrationTest
+Fix [25](https://github.com/davidsowerby/q3c-testutils/issues/25) check dependsOn integrationTest
 
 
 ---
 
-Fix [23](https://github.com/davidsowerby/q3c-testUtil/issues/23) Integration tests added
+Fix [23](https://github.com/davidsowerby/q3c-testutils/issues/23) Integration tests added
 
 Build file modified and dummy tests included
 
 
 ---
 
-Fix [22](https://github.com/davidsowerby/q3c-testUtil/issues/22) Versioning plugin
+Fix [22](https://github.com/davidsowerby/q3c-testutils/issues/22) Versioning plugin
 
 Script plugin for versioning strategy of major.minor,<jenkins build number>
 Requires setting of ext.majorMinorVersion in build.gradle
@@ -150,7 +178,7 @@ Merge remote-tracking branch 'origin/develop' into develop
 
 ---
 
-Fix [20](https://github.com/davidsowerby/q3c-testUtil/issues/20) TestResource corrected
+Fix [20](https://github.com/davidsowerby/q3c-testutils/issues/20) TestResource corrected
 
 Uses Class.getResource() correctly, all previous methods deprecated and will be removed by v0.9
 Tests and test resources refactored to mirror source correctly
@@ -170,17 +198,17 @@ Added to test build trigger for CI
 ---
 ---
 
-# [0.8.1](https://github.com/davidsowerby/q3c-testUtil/tree/0.8.1) (2016-02-13)
+# [0.8.1](https://github.com/davidsowerby/q3c-testutils/tree/0.8.1) (2016-02-13)
 
 ## Summary
 
 - Released at version 0.8.1
 - Release notes and version.properties generated
 - Updated version information
-- Fix [18](https://github.com/davidsowerby/q3c-testUtil/issues/18) Removed Guice
-- See [17](https://github.com/davidsowerby/q3c-testUtil/issues/17) Tests failed on Travis
+- Fix [18](https://github.com/davidsowerby/q3c-testutils/issues/18) Removed Guice
+- See [17](https://github.com/davidsowerby/q3c-testutils/issues/17) Tests failed on Travis
 - Merge remote-tracking branch 'origin/master'
-- Fix [16](https://github.com/davidsowerby/q3c-testUtil/issues/16) Spock tests moved
+- Fix [16](https://github.com/davidsowerby/q3c-testutils/issues/16) Spock tests moved
 - Update Readme - badge style only
 - Switched from gradlew to gradle
 - Update README.md
@@ -195,18 +223,18 @@ Added to test build trigger for CI
 - Re-instated badges fro Travis and Coveralls
 - Removed gradle wrapper (confirmed that Travis build still fails when included)
 - Re-instated gradle wrapper
-- Fix [14](https://github.com/davidsowerby/q3c-testUtil/issues/14) Reverted to 'master' build
+- Fix [14](https://github.com/davidsowerby/q3c-testutils/issues/14) Reverted to 'master' build
 - Removed README without extension - did not help with coveralls
 - Added README without extension to test coveralls
 - Reverted to good build, modified README
-- Fix [11](https://github.com/davidsowerby/q3c-testUtil/issues/11) optionally retrieve bintray key
-- Fix [11](https://github.com/davidsowerby/q3c-testUtil/issues/11) catch exception on Bintray key not found
-- See [9](https://github.com/davidsowerby/q3c-testUtil/issues/9) Gradle wrapper removed
+- Fix [11](https://github.com/davidsowerby/q3c-testutils/issues/11) optionally retrieve bintray key
+- Fix [11](https://github.com/davidsowerby/q3c-testutils/issues/11) catch exception on Bintray key not found
+- See [9](https://github.com/davidsowerby/q3c-testutils/issues/9) Gradle wrapper removed
 - Released at version 0.8.0
 - Release notes and version.properties generated
-- Fix [10](https://github.com/davidsowerby/q3c-testUtil/issues/10) bintray upload added
-- Fix [8](https://github.com/davidsowerby/q3c-testUtil/issues/8) q3c-gradle added to build file
-- Fix [7](https://github.com/davidsowerby/q3c-testUtil/issues/7) Additional methods
+- Fix [10](https://github.com/davidsowerby/q3c-testutils/issues/10) bintray upload added
+- Fix [8](https://github.com/davidsowerby/q3c-testutils/issues/8) q3c-gradle added to build file
+- Fix [7](https://github.com/davidsowerby/q3c-testutils/issues/7) Additional methods
 - Preparation for Travis
 - [36](https://github.com/davidsowerby/krail-master/issues/36) rename build file
 - [340](https://github.com/davidsowerby/krail/issues/340) FindBugs analysis complete
@@ -222,17 +250,17 @@ Added to test build trigger for CI
 ## Issues closed
 
 ### Fixes
-- [11](https://github.com/davidsowerby/q3c-testUtil/issues/11) Bintray key not found on Travis
-- [16](https://github.com/davidsowerby/q3c-testUtil/issues/16) Code coverage incomplete from Jacoco
+- [11](https://github.com/davidsowerby/q3c-testutils/issues/11) Bintray key not found on Travis
+- [16](https://github.com/davidsowerby/q3c-testutils/issues/16) Code coverage incomplete from Jacoco
  
 
 ### Tasks
-- [10](https://github.com/davidsowerby/q3c-testUtil/issues/10) add bintray upload to build.gradle
-- [14](https://github.com/davidsowerby/q3c-testUtil/issues/14) Revert out of Travis (use master build)
-- [18](https://github.com/davidsowerby/q3c-testUtil/issues/18) Remove Guice from build
-- [5](https://github.com/davidsowerby/q3c-testUtil/issues/5) Remove TestUtils
-- [7](https://github.com/davidsowerby/q3c-testUtil/issues/7) Additional methods
-- [8](https://github.com/davidsowerby/q3c-testUtil/issues/8) q3c gradle needed in build file
+- [10](https://github.com/davidsowerby/q3c-testutils/issues/10) add bintray upload to build.gradle
+- [14](https://github.com/davidsowerby/q3c-testutils/issues/14) Revert out of Travis (use master build)
+- [18](https://github.com/davidsowerby/q3c-testutils/issues/18) Remove Guice from build
+- [5](https://github.com/davidsowerby/q3c-testutils/issues/5) Remove TestUtils
+- [7](https://github.com/davidsowerby/q3c-testutils/issues/7) Additional methods
+- [8](https://github.com/davidsowerby/q3c-testutils/issues/8) q3c gradle needed in build file
  
 
 
@@ -252,14 +280,14 @@ Updated version information
 
 ---
 
-Fix [18](https://github.com/davidsowerby/q3c-testUtil/issues/18) Removed Guice
+Fix [18](https://github.com/davidsowerby/q3c-testutils/issues/18) Removed Guice
 
 Added cglib-nodeps as required by Spock
 
 
 ---
 
-See [17](https://github.com/davidsowerby/q3c-testUtil/issues/17) Tests failed on Travis
+See [17](https://github.com/davidsowerby/q3c-testutils/issues/17) Tests failed on Travis
 
 Caused by absolute file comparison.  Modified tests to take account of running on different platform
 
@@ -271,7 +299,7 @@ Merge remote-tracking branch 'origin/master'
 
 ---
 
-Fix [16](https://github.com/davidsowerby/q3c-testUtil/issues/16) Spock tests moved
+Fix [16](https://github.com/davidsowerby/q3c-testutils/issues/16) Spock tests moved
 
 In order to include Spock tests in coverage report, they need to be in the test/groovy folder
 
@@ -343,7 +371,7 @@ Re-instated gradle wrapper
 
 ---
 
-Fix [14](https://github.com/davidsowerby/q3c-testUtil/issues/14) Reverted to 'master' build
+Fix [14](https://github.com/davidsowerby/q3c-testutils/issues/14) Reverted to 'master' build
 
 Removed Travis reference from README
 
@@ -365,17 +393,17 @@ Reverted to good build, modified README
 
 ---
 
-Fix [11](https://github.com/davidsowerby/q3c-testUtil/issues/11) optionally retrieve bintray key
+Fix [11](https://github.com/davidsowerby/q3c-testutils/issues/11) optionally retrieve bintray key
 
 
 ---
 
-Fix [11](https://github.com/davidsowerby/q3c-testUtil/issues/11) catch exception on Bintray key not found
+Fix [11](https://github.com/davidsowerby/q3c-testutils/issues/11) catch exception on Bintray key not found
 
 
 ---
 
-See [9](https://github.com/davidsowerby/q3c-testUtil/issues/9) Gradle wrapper removed
+See [9](https://github.com/davidsowerby/q3c-testutils/issues/9) Gradle wrapper removed
 
 
 ---
@@ -389,19 +417,19 @@ Release notes and version.properties generated
 
 ---
 
-Fix [10](https://github.com/davidsowerby/q3c-testUtil/issues/10) bintray upload added
+Fix [10](https://github.com/davidsowerby/q3c-testutils/issues/10) bintray upload added
 
 
 ---
 
-Fix [8](https://github.com/davidsowerby/q3c-testUtil/issues/8) q3c-gradle added to build file
+Fix [8](https://github.com/davidsowerby/q3c-testutils/issues/8) q3c-gradle added to build file
 
 
 ---
 
-Fix [7](https://github.com/davidsowerby/q3c-testUtil/issues/7) Additional methods
+Fix [7](https://github.com/davidsowerby/q3c-testutils/issues/7) Additional methods
 
-Also Fix [5](https://github.com/davidsowerby/q3c-testUtil/issues/5) removed TestUtil
+Also Fix [5](https://github.com/davidsowerby/q3c-testutils/issues/5) removed TestUtil
 Improved testing
 Prepared for Travis / Coverall
 Version info added for next release
@@ -456,7 +484,7 @@ Release notes and version.properties generated
 ---
 ---
 
-# [0.7.9](https://github.com/davidsowerby/q3c-testUtil/tree/0.7.9) (2015-05-19)
+# [0.7.9](https://github.com/davidsowerby/q3c-testutils/tree/0.7.9) (2015-05-19)
 
 ## Summary
 
@@ -503,7 +531,7 @@ Update README.md
 ---
 ---
 
-# [0.7.8](https://github.com/davidsowerby/q3c-testUtil/tree/0.7.8) (2015-04-20)
+# [0.7.8](https://github.com/davidsowerby/q3c-testutils/tree/0.7.8) (2015-04-20)
 
 ## Summary
 
@@ -554,7 +582,7 @@ Release notes and version.properties generated
 ---
 ---
 
-# [0.7.6](https://github.com/davidsowerby/q3c-testUtil/tree/0.7.6) (2015-03-14)
+# [0.7.6](https://github.com/davidsowerby/q3c-testutils/tree/0.7.6) (2015-03-14)
 
 ## Summary
 
@@ -596,14 +624,14 @@ LogMonitor reworked to use Logback
 ---
 ---
 
-# [0.7.5](https://github.com/davidsowerby/q3c-testUtil/tree/0.7.5) (2015-03-01)
+# [0.7.5](https://github.com/davidsowerby/q3c-testutils/tree/0.7.5) (2015-03-01)
 
 ## Summary
 
 - Released, see tag for version
 - Release notes and version.properties generated
 - Updated version information
-- Fix [6](https://github.com/davidsowerby/q3c-testUtil/issues/6) Added ClassAcceptFilter to LogMonitor
+- Fix [6](https://github.com/davidsowerby/q3c-testutils/issues/6) Added ClassAcceptFilter to LogMonitor
 
 
 ## Issues closed
@@ -624,7 +652,7 @@ Updated version information
 
 ---
 
-Fix [6](https://github.com/davidsowerby/q3c-testUtil/issues/6) Added ClassAcceptFilter to LogMonitor
+Fix [6](https://github.com/davidsowerby/q3c-testutils/issues/6) Added ClassAcceptFilter to LogMonitor
 
 By default the LogMonitor will now only log events from specified classes
 
@@ -632,13 +660,13 @@ By default the LogMonitor will now only log events from specified classes
 ---
 ---
 
-# [0.7.4](https://github.com/davidsowerby/q3c-testUtil/tree/0.7.4) (2015-02-16)
+# [0.7.4](https://github.com/davidsowerby/q3c-testutils/tree/0.7.4) (2015-02-16)
 
 ## Summary
 
 - Released, see tag for version
-- Fix [4](https://github.com/davidsowerby/q3c-testUtil/issues/4) TestResource reworked
-- Fix [1](https://github.com/davidsowerby/q3c-testUtil/issues/1) TestResource reworked
+- Fix [4](https://github.com/davidsowerby/q3c-testutils/issues/4) TestResource reworked
+- Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) TestResource reworked
 - Update version information
 - gitattributes added
 
@@ -646,7 +674,7 @@ By default the LogMonitor will now only log events from specified classes
 ## Issues closed
 
 ### Fixes
-- [4](https://github.com/davidsowerby/q3c-testUtil/issues/4) Inconsistent test paths
+- [4](https://github.com/davidsowerby/q3c-testutils/issues/4) Inconsistent test paths
  
 
 
@@ -656,7 +684,7 @@ Released, see tag for version
 
 ---
 
-Fix [4](https://github.com/davidsowerby/q3c-testUtil/issues/4) TestResource reworked
+Fix [4](https://github.com/davidsowerby/q3c-testutils/issues/4) TestResource reworked
 
 The method for identifying the project root is changed to try and accommodate IDEA, Eclipse and Gradle, though unable to test for Eclipse.
 
@@ -665,7 +693,7 @@ Release notes and version.properties generated
 
 ---
 
-Fix [1](https://github.com/davidsowerby/q3c-testUtil/issues/1) TestResource reworked
+Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) TestResource reworked
 
 The method for identifying the project root is changed to try and accommodate IDEA, Eclipse and Gradle, though unable to test for Eclipse.
 
@@ -685,7 +713,7 @@ To overcome Linux/Windows line ending issues
 ---
 ---
 
-# [0.7.3](https://github.com/davidsowerby/q3c-testUtil/tree/0.7.3) (2015-01-31)
+# [0.7.3](https://github.com/davidsowerby/q3c-testutils/tree/0.7.3) (2015-01-31)
 
 ## Summary
 
@@ -697,20 +725,20 @@ To overcome Linux/Windows line ending issues
 - Set version information
 - Updated README files to conform to q3c-gradle format.  See davidsowerby/krail-master#315.
 - Javadoc
-- Fix [3](https://github.com/davidsowerby/q3c-testUtil/issues/3). group now set by this project's build file
-- Fix [2](https://github.com/davidsowerby/q3c-testUtil/issues/2). Test utilities moved in from krail
+- Fix [3](https://github.com/davidsowerby/q3c-testutils/issues/3). group now set by this project's build file
+- Fix [2](https://github.com/davidsowerby/q3c-testutils/issues/2). Test utilities moved in from krail
 - See [313](https://github.com/davidsowerby/krail/issues/313).  ExampleUtil moved into this project
-- Fix [1](https://github.com/davidsowerby/q3c-testUtil/issues/1) Removed IDEA project files from Git
+- Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) Removed IDEA project files from Git
 
 
 ## Issues closed
 
 ### Fixes
-- [3](https://github.com/davidsowerby/q3c-testUtil/issues/3) Group incorrect
+- [3](https://github.com/davidsowerby/q3c-testutils/issues/3) Group incorrect
  
 
 ### Tasks
-- [2](https://github.com/davidsowerby/q3c-testUtil/issues/2) Bring in test utilities from krail core
+- [2](https://github.com/davidsowerby/q3c-testutils/issues/2) Bring in test utilities from krail core
  
 
 
@@ -756,14 +784,14 @@ Javadoc
 
 ---
 
-Fix [3](https://github.com/davidsowerby/q3c-testUtil/issues/3). group now set by this project's build file
+Fix [3](https://github.com/davidsowerby/q3c-testutils/issues/3). group now set by this project's build file
 
 Overrides the default 'uk.q3c.krail' set by the master build, with 'uk.q3c'
 
 
 ---
 
-Fix [2](https://github.com/davidsowerby/q3c-testUtil/issues/2). Test utilities moved in from krail
+Fix [2](https://github.com/davidsowerby/q3c-testutils/issues/2). Test utilities moved in from krail
 
 FileTestUtil and TesUtils copied in.  Will still need to be deleted from krail, see [314](https://github.com/davidsowerby/krail/issues/314)
 
@@ -775,13 +803,13 @@ See [313](https://github.com/davidsowerby/krail/issues/313).  ExampleUtil moved 
 
 ---
 
-Fix [1](https://github.com/davidsowerby/q3c-testUtil/issues/1) Removed IDEA project files from Git
+Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) Removed IDEA project files from Git
 
 
 ---
 ---
 
-# [0.7.2](https://github.com/davidsowerby/q3c-testUtil/tree/0.7.2) (2015-01-27)
+# [0.7.2](https://github.com/davidsowerby/q3c-testutils/tree/0.7.2) (2015-01-27)
 
 ## Summary
 
