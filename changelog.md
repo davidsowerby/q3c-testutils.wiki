@@ -2,6 +2,30 @@
 # Change Log for q3c-testutils
 
 
+# [0.11.0.2](https://github.com/davidsowerby/q3c-testutils/tree/develop) (2017-08-30)
+
+## Summary
+
+- Switched off changelog generation, see [46](https://github.com/davidsowerby/q3c-testutils/issues/46)
+- Renamed from q3c-testUtil
+
+
+## Issues closed
+   None
+
+## Detail
+
+Switched off changelog generation, see [46](https://github.com/davidsowerby/q3c-testutils/issues/46)
+
+
+---
+
+Renamed from q3c-testUtil
+
+
+---
+---
+
 # [0.10.0.0.68d40b5](https://github.com/davidsowerby/q3c-testutils/tree/0.10.0.0.68d40b5) (2017-07-26)
 
 ## Summary
