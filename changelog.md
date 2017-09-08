@@ -2,7 +2,29 @@
 # Change Log for q3c-testutils
 
 
-# [0.11.0.2](https://github.com/davidsowerby/q3c-testutils/tree/develop) (2017-08-30)
+# [0.11.0.3](https://github.com/davidsowerby/q3c-testutils/tree/develop) (2017-09-08)
+
+## Summary
+
+- Fix [46](https://github.com/davidsowerby/q3c-testutils/issues/46) updated to kaytee-plugin 0.18.4.1
+
+
+## Issues closed
+
+### Fixes
+- [46](https://github.com/davidsowerby/q3c-testutils/issues/46) KayTee build: Generate Change Log failed
+ 
+
+
+## Detail
+
+Fix [46](https://github.com/davidsowerby/q3c-testutils/issues/46) updated to kaytee-plugin 0.18.4.1
+
+
+---
+---
+
+# [0.11.0.1](https://github.com/davidsowerby/q3c-testutils/tree/0.11.0.1) (2017-08-30)
 
 ## Summary
 
@@ -732,102 +754,6 @@ Update version information
 gitattributes added
 
 To overcome Linux/Windows line ending issues
-
-
----
----
-
-# [0.7.3](https://github.com/davidsowerby/q3c-testutils/tree/0.7.3) (2015-01-31)
-
-## Summary
-
-- Released, see tag for version
-- Refined README files
-- Release notes and version.properties generated
-- Release notes and version.properties generated
-- Merge branch 'master' into develop
-- Set version information
-- Updated README files to conform to q3c-gradle format.  See davidsowerby/krail-master#315.
-- Javadoc
-- Fix [3](https://github.com/davidsowerby/q3c-testutils/issues/3). group now set by this project's build file
-- Fix [2](https://github.com/davidsowerby/q3c-testutils/issues/2). Test utilities moved in from krail
-- See [313](https://github.com/davidsowerby/krail/issues/313).  ExampleUtil moved into this project
-- Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) Removed IDEA project files from Git
-
-
-## Issues closed
-
-### Fixes
-- [3](https://github.com/davidsowerby/q3c-testutils/issues/3) Group incorrect
- 
-
-### Tasks
-- [2](https://github.com/davidsowerby/q3c-testutils/issues/2) Bring in test utilities from krail core
- 
-
-
-## Detail
-
-Released, see tag for version
-
----
-
-Refined README files
-
-
----
-
-Release notes and version.properties generated
-
----
-
-Release notes and version.properties generated
-
----
-
-Merge branch 'master' into develop
-
-Conflicts:
-	.idea/.name
-
-
----
-
-Set version information
-
-
----
-
-Updated README files to conform to q3c-gradle format.  See davidsowerby/krail-master#315.
-
-
----
-
-Javadoc
-
-
----
-
-Fix [3](https://github.com/davidsowerby/q3c-testutils/issues/3). group now set by this project's build file
-
-Overrides the default 'uk.q3c.krail' set by the master build, with 'uk.q3c'
-
-
----
-
-Fix [2](https://github.com/davidsowerby/q3c-testutils/issues/2). Test utilities moved in from krail
-
-FileTestUtil and TesUtils copied in.  Will still need to be deleted from krail, see [314](https://github.com/davidsowerby/krail/issues/314)
-
-
----
-
-See [313](https://github.com/davidsowerby/krail/issues/313).  ExampleUtil moved into this project
-
-
----
-
-Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) Removed IDEA project files from Git
 
 
 ---
