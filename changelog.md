@@ -2,7 +2,7 @@
 # Change Log for q3c-testutils
 
 
-# [0.11.0.3](https://github.com/davidsowerby/q3c-testutils/tree/develop) (2017-09-08)
+# [0.11.0.3](https://github.com/davidsowerby/q3c-testutils/tree/0.11.0.3) (2017-09-08)
 
 ## Summary
 
@@ -755,6 +755,352 @@ gitattributes added
 
 To overcome Linux/Windows line ending issues
 
+
+---
+---
+
+# [0.7.3](https://github.com/davidsowerby/q3c-testutils/tree/0.7.3) (2015-01-31)
+
+## Summary
+
+- Released, see tag for version
+- Refined README files
+- Release notes and version.properties generated
+- Release notes and version.properties generated
+- Merge branch 'master' into develop
+- Set version information
+- Updated README files to conform to q3c-gradle format.  See davidsowerby/krail-master#315.
+- Javadoc
+- Fix [3](https://github.com/davidsowerby/q3c-testutils/issues/3). group now set by this project's build file
+- Fix [2](https://github.com/davidsowerby/q3c-testutils/issues/2). Test utilities moved in from krail
+- See [313](https://github.com/davidsowerby/krail/issues/313).  ExampleUtil moved into this project
+- Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) Removed IDEA project files from Git
+
+
+## Issues closed
+
+### Fixes
+- [3](https://github.com/davidsowerby/q3c-testutils/issues/3) Group incorrect
+ 
+
+### Tasks
+- [2](https://github.com/davidsowerby/q3c-testutils/issues/2) Bring in test utilities from krail core
+ 
+
+
+## Detail
+
+Released, see tag for version
+
+---
+
+Refined README files
+
+
+---
+
+Release notes and version.properties generated
+
+---
+
+Release notes and version.properties generated
+
+---
+
+Merge branch 'master' into develop
+
+Conflicts:
+	.idea/.name
+
+
+---
+
+Set version information
+
+
+---
+
+Updated README files to conform to q3c-gradle format.  See davidsowerby/krail-master#315.
+
+
+---
+
+Javadoc
+
+
+---
+
+Fix [3](https://github.com/davidsowerby/q3c-testutils/issues/3). group now set by this project's build file
+
+Overrides the default 'uk.q3c.krail' set by the master build, with 'uk.q3c'
+
+
+---
+
+Fix [2](https://github.com/davidsowerby/q3c-testutils/issues/2). Test utilities moved in from krail
+
+FileTestUtil and TesUtils copied in.  Will still need to be deleted from krail, see [314](https://github.com/davidsowerby/krail/issues/314)
+
+
+---
+
+See [313](https://github.com/davidsowerby/krail/issues/313).  ExampleUtil moved into this project
+
+
+---
+
+Fix [1](https://github.com/davidsowerby/q3c-testutils/issues/1) Removed IDEA project files from Git
+
+
+---
+---
+
+# [0.7.2](https://github.com/davidsowerby/q3c-testutils/tree/0.7.2) (2015-01-27)
+
+## Summary
+
+- Recovering failed fast-forward during release
+- Updated version control file version.properties
+- Reset after failed release task
+- Restored multi-project build, regression tests green
+- Restored multi-project build, regression tests green
+- added gradle wrapper
+- standardised build
+- Merge branch 'master' of https://github.com/davidsowerby/q3c-testUtil
+- Changed package to uk.q3c.util instead of uk.q3c.krail - these are general utilities, not related to Krail
+- Create README.md
+- Tidies up the build
+- cleaning up git
+- IDEA control files
+- pointed version test to demo (was testapp even in demo)
+- Completed renaming apart from project names themselves.  All tests green
+- Pages renamed to uk.q3c.krail from uk.co.v7
+- Upgrade to Vaadin 7.3.4
+- LocaleContainer (and therefore DefaultLocaleSelector) list languages in their own locale.  Germany is therefore always Deutsch (Deutschland) regardless of the display locale of the rest of the page
+- V7ViewChangeEvent contains fromState and toState.  See #270
+- removed eclipse files. Fixes #285
+- I18NKey2 developed
+- Translate is an interface, default implementation is MapTranslate. see #274
+- Correctly eliminates duplicate jars in war
+- Testbench changes: navtree allows selection by caption "path"
+- Vaadin 7.3.2
+- Backed out TestBench 4 changes
+- Standardising common Entity interface
+- Preparing to swicth to gradle wrapper
+- moved TestUtils to src/main instead of src/test
+- Merged back from master
+- fixes #259
+- Cleaning up git for IDEA
+- Locale switching tests added, for NavTree and NavMenu.  Difference is sort order noted, see #257
+- All existing functional tests pass, but a couple more needed.  All unit tests green.
+- Beofre extracting Sitemap interfaces
+- Corrected test - log monitor was not being closed
+- removed fest.assert from tests, closes #210
+- Tests working except for those logging in via Testbench.
+- extracted common TestBench code to separate testbench sub-project
+
+
+## Issues closed
+   None
+
+## Detail
+
+Recovering failed fast-forward during release
+
+
+---
+
+Updated version control file version.properties
+
+---
+
+Reset after failed release task
+
+
+---
+
+Restored multi-project build, regression tests green
+
+
+---
+
+Restored multi-project build, regression tests green
+
+
+---
+
+added gradle wrapper
+
+
+---
+
+standardised build
+
+
+---
+
+Merge branch 'master' of https://github.com/davidsowerby/q3c-testUtil
+
+
+---
+
+Changed package to uk.q3c.util instead of uk.q3c.krail - these are general utilities, not related to Krail
+
+
+---
+
+Create README.md
+
+---
+
+Tidies up the build
+
+
+---
+
+cleaning up git
+
+
+---
+
+IDEA control files
+
+
+---
+
+pointed version test to demo (was testapp even in demo)
+
+
+---
+
+Completed renaming apart from project names themselves.  All tests green
+
+
+---
+
+Pages renamed to uk.q3c.krail from uk.co.v7
+
+
+---
+
+Upgrade to Vaadin 7.3.4
+
+
+---
+
+LocaleContainer (and therefore DefaultLocaleSelector) list languages in their own locale.  Germany is therefore always Deutsch (Deutschland) regardless of the display locale of the rest of the page
+
+
+---
+
+V7ViewChangeEvent contains fromState and toState.  See #270
+
+
+---
+
+removed eclipse files. Fixes #285
+
+
+---
+
+I18NKey2 developed
+
+
+---
+
+Translate is an interface, default implementation is MapTranslate. see #274
+
+
+---
+
+Correctly eliminates duplicate jars in war
+PageObjects used in tests.  Problem with MenuBarElement see #275
+
+
+---
+
+Testbench changes: navtree allows selection by caption "path"
+Added element for IntStepper.
+All green
+
+
+---
+
+Vaadin 7.3.2
+
+
+---
+
+Backed out TestBench 4 changes
+Fixed problem with inconsistent test results, 'cleantest' added to Gradle script
+
+
+---
+
+Standardising common Entity interface
+
+
+---
+
+Preparing to swicth to gradle wrapper
+
+
+---
+
+moved TestUtils to src/main instead of src/test
+improved a log message
+
+
+---
+
+Merged back from master
+
+
+---
+
+fixes #259
+
+
+---
+
+Cleaning up git for IDEA
+
+
+---
+
+Locale switching tests added, for NavTree and NavMenu.  Difference is sort order noted, see #257
+
+
+---
+
+All existing functional tests pass, but a couple more needed.  All unit tests green.
+Closes #245, #253
+
+
+---
+
+Beofre extracting Sitemap interfaces
+
+---
+
+Corrected test - log monitor was not being closed
+
+---
+
+removed fest.assert from tests, closes #210
+
+---
+
+Tests working except for those logging in via Testbench.
+Removed @UIscoped from views, and scoped in them in the module (Direct
+only currently, File and Annotation still to do).  see #175
+
+---
+
+extracted common TestBench code to separate testbench sub-project
+closes #181
+created a separate testUtils sub-project but not used for anything yet
+updated README.md
 
 ---
 ---
